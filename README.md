@@ -32,20 +32,6 @@ A **responsive front-end clone of X (formerly Twitter)** built with **HTML, Tail
 
 ---
 
-## Folder Structure
-
-project-root/
-│
-├── index.html        # Main HTML file
-├── src/
-│   └── output.css    # Tailwind CSS compiled file
-├── img/              # Images used for posts and profiles
-├── video/            # Videos used in posts
-└── README.md         # Project description and documentation
-
-
----
-
 ## Future Improvements
 
 - Add dynamic post creation using JavaScript  
