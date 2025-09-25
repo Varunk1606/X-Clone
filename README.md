@@ -36,12 +36,13 @@ A **responsive front-end clone of X (formerly Twitter)** built with **HTML, Tail
 
 project-root/
 │
-├── index.html # Main HTML file
+├── index.html        # Main HTML file
 ├── src/
-│ └── output.css # Tailwind compiled CSS
-├── img/ # Images for posts and profiles
-├── video/ # Videos used in posts
-└── README.md # Project description
+│   └── output.css    # Tailwind CSS compiled file
+├── img/              # Images used for posts and profiles
+├── video/            # Videos used in posts
+└── README.md         # Project description and documentation
+
 
 ---
 
