@@ -1,6 +1,6 @@
 # X-Clone Social Media Webpage
 
-A **responsive front-end clone of X (formerly Twitter)** built with **HTML, Tailwind CSS, and JavaScript**. This project replicates the main social media interface, including a sidebar navigation, interactive feed with posts (text, images, videos), trending topics, and "Who to Follow" suggestions. It's perfect for showcasing **responsive UI design and modern front-end development skills**.
+A **responsive front-end clone of X (formerly Twitter)** built with **HTML and Tailwind CSS**. This project replicates the main social media interface, including a sidebar navigation, interactive feed with posts (text, images, videos), trending topics, and "Who to Follow" suggestions. It's perfect for showcasing **responsive UI design and modern front-end development skills**.
 
 ---
 
@@ -17,8 +17,7 @@ A **responsive front-end clone of X (formerly Twitter)** built with **HTML, Tail
 ## Technologies Used
 
 - **HTML5** – Structure of the webpage  
-- **Tailwind CSS** – Styling and responsive layout  
-- **JavaScript** – Minimal interactivity  
+- **Tailwind CSS** – Styling and responsive layout    
 - **SVG & Material Symbols** – Icons and graphical elements  
 - **Media** – Images and videos for posts  
 
